@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Chat Geral</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="chat">
+  <ul id="messages"></ul>
+
+  <form id="form">
+  <label class="upload-btn">
+    +
+    <input type="file" id="file" hidden>
+  </label>
+
+  <input id="input" type="text" placeholder="Mensagem">
+  <button>Enviar</button>
+</form>
+
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

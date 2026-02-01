@@ -1,0 +1,282 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #0f172a;
+  color: white;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.login {
+  margin: auto;
+  background: #1e293b;
+  padding: 30px;
+  border-radius: 12px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0 0 25px rgba(0,0,0,0.5);
+}
+
+.login h2 {
+  margin-bottom: 15px;
+}
+
+.login input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  margin-bottom: 10px;
+  background: #0f172a;
+  color: white;
+}
+
+.login button {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #38bdf8;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.login button:hover {
+  background: #0ea5e9;
+}
+
+/* CHAT */
+
+.chat {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+#messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 15px;
+  list-style: none;
+  scroll-behavior: smooth;
+}
+
+#messages li {
+  background: #1e293b;
+  margin-bottom: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  max-width: 70%;
+  word-wrap: break-word;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+#messages b {
+  color: #38bdf8;
+}
+
+#messages a {
+  color: #22d3ee;
+  text-decoration: none;
+}
+
+#messages a:hover {
+  text-decoration: underline;
+}
+
+/* FORM */
+
+form {
+  display: flex;
+  gap: 6px;
+  padding: 10px;
+  background: #020617;
+  border-top: 1px solid #1e293b;
+}
+
+form input[type="text"] {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #1e293b;
+  color: white;
+}
+
+form input[type="file"] {
+  color: white;
+}
+
+form button {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  background: #38bdf8;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+form button:hover {
+  background: #0ea5e9;
+}
+
+.upload-btn {
+  width: 40px;
+  height: 40px;
+  background: #38bdf8;
+  color: black;
+  font-size: 24px;
+  font-weight: bold;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.upload-btn:hover {
+  background: #0ea5e9;
+}
+
+.preview {
+  max-width: 200px;
+  border-radius: 8px;
+  margin-top: 5px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.preview:hover {
+  transform: scale(1.05);
+}
+
+/* ===== RESPONSIVO ===== */
+
+@media (max-width: 768px) {
+
+  .login {
+    width: 90%;
+    padding: 20px;
+  }
+
+  #messages li {
+    max-width: 95%;
+    font-size: 14px;
+  }
+
+  form {
+    padding: 8px;
+    gap: 4px;
+  }
+
+  form input[type="text"] {
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  .upload-btn {
+    width: 36px;
+    height: 36px;
+    font-size: 20px;
+  }
+
+  form button {
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+
+  .preview {
+    max-width: 140px;
+  }
+}
+
+/* telas muito pequenas (celular pequeno) */
+@media (max-width: 480px) {
+
+  body {
+    font-size: 14px;
+  }
+
+  #messages {
+    padding: 8px;
+  }
+
+  #messages li {
+    padding: 8px;
+  }
+
+  .preview {
+    max-width: 120px;
+  }
+}
+
+.file-preview {
+  width: 100%;
+  height: 200px;
+  border-radius: 8px;
+  margin-top: 5px;
+  border: none;
+  background: white;
+}
+
+/* ===== WHATSAPP STYLE AJUSTADO ===== */
+
+#messages {
+  display: flex;
+  flex-direction: column;
+}
+
+#messages li {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+  max-width: 75%;
+}
+
+.username {
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 4px;
+}
+
+/* mensagem dos outros (esquerda) */
+.other {
+  align-self: flex-start;
+}
+
+.other .bubble {
+  background: #1e293b;
+  color: white;
+  border-radius: 12px 12px 12px 4px;
+}
+
+/* sua mensagem (direita) */
+.me {
+  align-self: flex-end;
+  text-align: right;
+}
+
+.me .bubble {
+  background: white;
+  color: black;
+  border-radius: 12px 12px 4px 12px;
+}
+
+.bubble {
+  padding: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+  word-wrap: break-word;
+}
+
